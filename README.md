@@ -1,12 +1,19 @@
-# Hi, I’m Paulo Valverde
+# Paulo Valverde
 
-I started out in real estate law in Peru. Today I manage data and technology operations in affordable housing. Whether I’m reading a contract or reviewing a dashboard, I still ask the same question. **Where did that number come from?**
+I lead data and technology operations in affordable housing, from IT strategy to hands-on engineering. I started out as a geeky lawyer. Eventually, the geek won.
 
-I use SQL and Power BI to help teams trace figures back to their source. I also build automations around tools people already use, like Excel, so they can spend less time copying numbers and more time checking what changed.
+## Data engineering and reporting
 
-## What I’m exploring
+I design and manage data warehouses, build pipelines with Python, dlt, and dbt, and develop reporting solutions with Power BI.
 
-- **Data engineering** — how to catch changes in source data before they reach a report.
-- **Applied AI** — how to make it easy for someone to check an AI-generated answer against the original document.
+## Semantic layer and AI integration
 
-I also run a homelab where I host apps I use every day. That gives me a good reason to practice restoring backups.
+I define business metrics through a semantic layer using dbt and MetricFlow. I build Model Context Protocol (MCP) servers that connect AI assistants to business data and work on context engineering to give them the definitions, relationships, and business rules needed to interpret it.
+
+## Workflow automation
+
+I evaluate which processes benefit from traditional automation, where AI adds value, and where human judgment is needed.
+
+## Continuous learning
+
+Since 2024, I’ve built and managed my own infrastructure, including a five-node Proxmox cluster, Docker Swarm, TrueNAS, networking, backups, and disaster recovery.
